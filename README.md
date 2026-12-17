@@ -97,8 +97,8 @@ constructors (including chaining to a base class), properties and private fields
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/aryanthakur-04/csharp-oop-bank-app.git
-   cd csharp-oop-bank-app
+   git clone https://github.com/aryanthakur-04/csharp-oop-bank-app-.git
+   cd csharp-oop-bank-app-
    ```
 
    (No Git? Use GitHub's **Code → Download ZIP**, extract it, and open a terminal in that folder.)
@@ -147,7 +147,7 @@ $250), so you can try Deposit or Withdraw immediately. Choose `2` to see them.
 ## Project Structure
 
 ```text
-csharp-oop-bank-app/
+csharp-oop-bank-app-/
 ├── BankApp.sln                      Solution file (groups the two projects)
 ├── src/
 │   └── BankApp/
